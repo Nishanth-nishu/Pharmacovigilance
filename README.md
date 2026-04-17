@@ -1,4 +1,4 @@
-# Project 4: Pharmacovigilance & Adverse Drug Event (ADE) Analytics
+# Pharmacovigilance & Adverse Drug Event (ADE) Analytics
 
 ## Overview
 This project focuses on post-market drug surveillance (Pharmacovigilance), sitting at the intersection of healthcare data analytics and drug discovery. The goal is to ingest real-world patient reports from the FDA's FAERS (Adverse Event Reporting System) database to detect hidden signals of adverse drug events (ADEs).
